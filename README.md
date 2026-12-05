@@ -1,3 +1,3 @@
-## Hi there 👋
+## Sun_0x46
 
 ![Eclipse](https://github.com/Sun-0x46/Sun-0x46/blob/33c570653ea15ec3f2e23261ece0ab3907775b47/492554453_2389891991391512_4734574224799793930_n.jpg)
